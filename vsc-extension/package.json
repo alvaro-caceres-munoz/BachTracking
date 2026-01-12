@@ -1,0 +1,45 @@
+{
+	"name": "bachtracking",
+	"description": "Control the BachTracking programming language from Visual Studio Code",
+	"version": "0.0.1",
+	"author": {
+		"name":"Álvaro Cáceres"
+	},
+	"engines": {
+		"vscode": "^1.32.0"
+	},
+	"keywords": ["live coding", "classical music", "bachtracking", "jazz", "music"],
+	"activationEvents": [
+		"onCommand:extension.startBachTracking"
+	],
+	"main": "./extension.js",
+	"contributes": {
+		"commands": [
+			{
+				"command": "extension.runCode",
+				"title": "Run Code",
+				"category": "BachTracking"
+			},
+			{
+				"command": "extension.startBachTracking",
+				"title": "Start BachTracking",
+				"category": "BachTracking"
+			}
+		],
+		"keybindings": [
+			{
+				"command": "extension.runCode",
+				"key": "ctrl-alt-R",
+				"when": "editorTextFocus"
+			}
+		]
+	},
+	"scripts": {},
+	"devDependencies": {
+		"@types/vscode": "^1.32.0"
+	},
+	"dependencies": {
+		"axios": "^0.19.0",
+		"vscode": "^1.1.36"
+	}
+}
